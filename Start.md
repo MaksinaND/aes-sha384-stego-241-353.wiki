@@ -5,7 +5,7 @@
 1. [Максина Надежда Дмитриевна](https://github.com/MaksinaND)
 1. [Столярж Степан Алексеевич](https://github.com/stepanstoliarzh)
 ## Документация
-![Picture](https://imgur.com/a/397D4NF)
+![Picture](https://i.imgur.com/gieg6dT.png)
 ### Диаграмма классов для сервера
 ### Диаграмма классов для клиента
 ## Ход работы
