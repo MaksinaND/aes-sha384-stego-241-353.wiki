@@ -115,3 +115,9 @@
 20.05.2025-04.06.2025 - testCase + дефект *.xls
 
 05.06.2025 - Спецификация требований
+
+----
+
+##7. Документы
+
+[testCase + дефект.xlsx](https://github.com/user-attachments/files/20638800/testCase.%2B.xlsx)
