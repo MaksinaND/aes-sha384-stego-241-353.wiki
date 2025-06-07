@@ -10,11 +10,13 @@
 | [Столярж Степан Алексеевич](https://github.com/stepanstoliarzh) |
 
 ---
-<table>
-  <tr>
-    <td style="text-align: left;"><b>Следующая страница</b></td>
-  </tr>
-  <tr>
-    <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Documentation">Документация</a></td>
-  </tr>
-<table>
+<div align="center">
+  <table>
+    <tr>
+      <td style="text-align: left;"><b>Следующая страница</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Documentation">Документация</a></td>
+    </tr>
+  </table>
+</div>
