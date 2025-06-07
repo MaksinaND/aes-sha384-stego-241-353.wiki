@@ -18,7 +18,7 @@
       <td style="text-align: center;"><b>Предыдущая страница</b></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Documentation">Документация</a></td>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Work-Progress">Ход работы</a></td>
     </tr>
   </table>
 </div>
