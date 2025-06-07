@@ -1,4 +1,5 @@
 ## Ход работы
+
 ---
 
 **🟣Максина Н.Д.**
@@ -42,3 +43,18 @@
 20.05.2025-04.06.2025 - testCase + дефект *.xls
 
 05.06.2025 - Спецификация требований
+
+---
+
+<div align="center">
+  <table>
+    <tr>
+      <td style="text-align: center;"><b>Предыдущая страница</b></td>
+      <td style="text-align: left;"><b>Следующая страница</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Information">Краткая информация</a></td>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Documents">Документы</a></td>
+    </tr>
+  </table>
+</div>
