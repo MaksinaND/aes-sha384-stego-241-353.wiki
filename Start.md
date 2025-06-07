@@ -118,7 +118,7 @@
 
 ----
 
-##7. Документы
+## 7. Документы
 
 [testCase + дефект.xlsx](https://github.com/user-attachments/files/20638800/testCase.%2B.xlsx)
 
