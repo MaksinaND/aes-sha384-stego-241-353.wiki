@@ -53,3 +53,18 @@
 - C++17 или выше
 - ОС: Windows / Linux
 - IDE: Qt Creator
+
+---
+
+<div align="center">
+  <table>
+    <tr>
+      <td style="text-align: center;"><b>Предыдущая страница</b></td>
+      <td style="text-align: left;"><b>Следующая страница</b></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Documentation">Документация</a></td>
+      <td><a href="https://github.com/MaksinaND/aes-sha384-stego-241-353/wiki/Work-Progress">Ход работы</a></td>
+    </tr>
+  </table>
+</div>
